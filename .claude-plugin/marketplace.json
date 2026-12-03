@@ -1,0 +1,13 @@
+{
+  "name": "paket-belajar-s7",
+  "owner": {
+    "name": "Sekartaji Studio"
+  },
+  "plugins": [
+    {
+      "name": "paket-belajar-s7",
+      "source": "./",
+      "description": "Paket belajar untuk admin dan koordinator Sekartaji: 6 skill pekerjaan harian akun plus 7 skill kelas Yuk Saling Berguru."
+    }
+  ]
+}
