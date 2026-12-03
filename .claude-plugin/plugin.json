@@ -1,9 +1,18 @@
 {
   "name": "paket-belajar-s7",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Paket belajar untuk admin dan koordinator Sekartaji: pekerjaan harian akun (jurnal kerja, rekap order, brief komisi, balas chat klien, laporan akun mingguan, arsip karya), ditambah tujuh skill kelas Yuk Saling Berguru untuk resume meeting, slide, tulisan, Brand Hub, dan website.",
   "author": {
     "name": "Sekartaji Studio"
   },
-  "keywords": ["admin", "koordinator", "order", "klien", "laporan", "arsip karya", "website", "bahasa indonesia"]
+  "keywords": [
+    "admin",
+    "koordinator",
+    "order",
+    "klien",
+    "laporan",
+    "arsip karya",
+    "website",
+    "bahasa indonesia"
+  ]
 }
